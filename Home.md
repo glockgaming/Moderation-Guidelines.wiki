@@ -28,10 +28,10 @@ If the message is a graphic, then use right click -> press Delete message and to
 Request form link: https://dis.gd/request
 
 * Other Guidelines~
-  * [Minor Guidelines]()
-  * [Major Guidelines]()
-  * [Severe Guidelines]()
-  * [ToS Violations]()
+  * [Minor Guidelines](https://github.com/glockgaming/Moderation-Guidelines/wiki/Minor-Guidelines)
+  * [Major Guidelines](https://github.com/glockgaming/Moderation-Guidelines/wiki/Major-Guidelines)
+  * [Severe Guidelines](https://github.com/glockgaming/Moderation-Guidelines/wiki/Severe-Guidelines)
+  * [ToS Violations](https://github.com/glockgaming/Moderation-Guidelines/wiki/Tos-Violations)
 
 **_IMPORTANT_**: Everything doesn't need to be mentioned in guidelines, you need to use common sense as well. We expect all the members to be humble and respectful towards each other as well as welcoming towards the new members in our Discord Server.
 
